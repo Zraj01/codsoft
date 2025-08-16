@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raj Choudhary | MERN Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+   
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+    body {background: #f4f4f9; color:#333; scroll-behavior:smooth;}
+    a {text-decoration:none; color: inherit;}
+    section {padding:60px 20px;}
+    h1,h2,h3{margin-bottom:20px;}
+    
+   
+    header {
+      height:100vh;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color:white;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+    header h1 {font-size:3rem; animation:fadeInDown 1.5s ease;}
+    header p {
+      font-size:1.5rem; 
+      margin-top:15px; 
+      color:#eee; 
+      animation:typing 4s steps(30) 1s forwards, blink 0.7s infinite step-end;
+      overflow:hidden;
+      white-space:nowrap;
+      border-right: 4px solid #fff;
+      width:0;
+    }
+    header .scroll-down {
+      position:absolute;
+      bottom:30px;
+      font-size:2rem;
+      animation:bounce 2s infinite;
+    }
+    
+   
+    #about {
+      display:flex; flex-wrap:wrap; gap:40px; justify-content:center; align-items:center; background:#fff;
+      padding:80px 20px;
+    }
+    #about img {
+      border-radius:50%;
+      width:220px; height:220px;
+      object-fit:cover;
+      transition:0.5s;
+    }
+    #about img:hover {transform: scale(1.1);}
+    #about div {max-width:600px; animation:fadeInLeft 1s;}
+    
+    
+    #skills {background:#f4f4f9; text-align:center;}
+    .skill-list {display:flex; flex-wrap:wrap; justify-content:center; gap:20px;}
+    .skill {
+      background:#fff; padding:15px 25px; border-radius:10px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+      transition:0.3s; position:relative; overflow:hidden;
+    }
+    .skill:hover {transform:translateY(-5px); background:#2575fc; color:white;}
+    .skill::before {
+      content:''; position:absolute; top:0; left:0; width:100%; height:100%;
+      background:linear-gradient(45deg, rgba(255,255,255,0.3), transparent);
+      transform:translateX(-100%); transition:0.5s;
+    }
+    .skill:hover::before {transform:translateX(100%);}
+    
+    
+    #projects {background:#fff;}
+    .project-container {display:flex; flex-wrap:wrap; justify-content:center; gap:30px;}
+    .project {
+      width:300px; background:#f4f4f9; border-radius:15px; overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:0.5s; cursor:pointer;
+    }
+    .project img {width:100%; height:200px; object-fit:cover; transition:0.3s;}
+    .project:hover img {transform:scale(1.1);}
+    .project div {padding:15px;}
+    .project h3{margin-bottom:10px; color:#2575fc;}
+    .project p{color:#555;}
+    
+   
+    #resume {background:#f4f4f9; text-align:center;}
+    #resume a {
+      display:inline-block; padding:12px 30px; margin-top:20px;
+      background:#2575fc; color:white; border-radius:8px; font-weight:600;
+      transition:0.3s;
+    }
+    #resume a:hover {background:#6a11cb;}
+    
+  
+    #contact {background:#fff; text-align:center;}
+    #contact p{margin-bottom:10px;}
+    
+   
+    footer {background:#1e1e2f; color:white; text-align:center; padding:20px 0;}
+    
+    @keyframes fadeInDown {from {opacity:0; transform:translateY(-50px);} to{opacity:1; transform:translateY(0);}}
+    @keyframes fadeInLeft {from {opacity:0; transform:translateX(-50px);} to{opacity:1; transform:translateX(0);}}
+    @keyframes typing {from {width:0;} to {width:23ch;}}
+    @keyframes blink {50% {border-color: transparent;}}
+    @keyframes bounce {0%, 100%{transform:translateY(0);} 50%{transform:translateY(-15px);}}
+    
+   
+    @media(max-width:768px){
+      #about {flex-direction:column;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Raj Choudhary</h1>
+    <p>MERN Developer</p>
+    <div class="scroll-down">&#8595;</div>
+  </header>
+
+  <section id="about">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBZ9mRgob5BKs1PKgS55MkjvS3P7BExjirHQ&s" alt="Raj Choudhary">
+    <div>
+      <h2>About Me</h2>
+      <p>Hello! I'm Raj Choudhary, a passionate MERN stack developer. I love building dynamic and responsive web applications. Skilled in MongoDB, Express.js, React.js, and Node.js. Always eager to learn and implement new technologies.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-list">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">MongoDB</div>
+      <div class="skill">Express.js</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-container">
+      <div class="project">
+        <img src="Screenshot 2025-08-16 161942.png" alt="Project 1">
+        <div>
+          <h3>Portfolio Website</h3>
+          <p>A responsive personal portfolio showcasing my projects and skills using HTML, CSS, and JavaScript.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkTx0PmRqiEIDxUzVk2qxlHX4Greig5fvM_g&s" alt="Project 2">
+        <div>
+          <h3>MERN E-commerce</h3>
+          <p>An online shopping platform built with MongoDB, Express.js, React, and Node.js for a full-stack experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <a href="resume.pdf" target="_blank">Download My Resume</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: rajchoudhary.com</p>
+    <p>Phone: +91 1234567890</p>
+  </section>
+
+  <footer>
+    &copy; All Rights Reserved
+  </footer>
+
+</body>
+</html>
